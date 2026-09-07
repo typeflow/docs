@@ -25,11 +25,11 @@
   },
   "devDependencies": {
     "@typeflowjs/lint-config": "github:typeflow/lint-config",
-    "@types/markdown-it-container": "^4.0.0",
-    "@types/node": "^26.1.1",
+    "@types/markdown-it-container": "^4.0.1",
+    "@types/node": "^26.4.1",
     "markdown-it-container": "^4.0.0",
-    "oxfmt": "^0.61.0",
-    "oxlint": "^1.76.0",
+    "oxfmt": "^0.66.0",
+    "oxlint": "^1.81.0",
     "typescript": "^5.5.0",
     "vitepress": "^1.6.4"
   },
